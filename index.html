@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#101827">
+<title>Wilyan: Missão do Pix</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="phone">
+  <header class="topbar">
+    <div><span class="eyebrow">EDIÇÃO DE ANIVERSÁRIO</span><h1>WILYAN <b>XP</b></h1></div>
+    <div class="level" id="levelLabel">FASE 01</div>
+  </header>
+
+  <section class="hud">
+    <div><small>PONTOS</small><strong id="score">000</strong></div>
+    <div><small>VIDAS</small><strong id="lives">♥ ♥ ♥</strong></div>
+    <div><small>MOEDAS</small><strong id="coins">0</strong></div>
+  </section>
+
+  <section class="screen">
+    <canvas id="game" width="360" height="640" aria-label="Jogo Wilyan Missão do Pix"></canvas>
+    <div class="overlay" id="startOverlay">
+      <div class="panel">
+        <div class="bigemoji">🎂</div>
+        <p class="eyebrow">UMA AVENTURA QUASE REAL</p>
+        <h2>WILYAN:<br><span>MISSÃO DO PIX</span></h2>
+        <p>Mais um ano vencendo boletos, bugs e barulhos misteriosos no Palio.</p>
+        <button id="startBtn">COMEÇAR A MISSÃO</button>
+        <small>Arraste o personagem ou use os controles.</small>
+      </div>
+    </div>
+    <div class="overlay hidden" id="endOverlay">
+      <div class="panel">
+        <div class="bigemoji">🏆</div>
+        <p class="eyebrow">MISSÃO CONCLUÍDA</p>
+        <h2>VOCÊ SOBREVIVEU<br><span>A MAIS UM ANO!</span></h2>
+        <p id="endText">Os bugs foram derrotados. Os boletos continuam, mas hoje é dia de festa.</p>
+        <div class="pixbox">
+          <strong>🎁 PRESENTE DE ANIVERSÁRIO</strong>
+          <p>Se você se divertiu, fortalece o Wilyan com um Pix. Qualquer valor já ajuda o personagem a continuar a campanha 😂</p>
+          <code id="pixKey">SUA-CHAVE-PIX-AQUI</code>
+          <button class="secondary" id="copyPix">COPIAR CHAVE PIX</button>
+          <small id="copyStatus">Chave provisória — personalize no arquivo game.js</small>
+        </div>
+        <button id="againBtn">JOGAR DE NOVO</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="controls">
+    <div class="control-hint">DESVIE DOS PROBLEMAS • PEGUE AS MOEDAS</div>
+    <div class="pad">
+      <button class="move" data-dir="-1" aria-label="Mover para esquerda">◀</button>
+      <div class="pad-label">MOVER</div>
+      <button class="move" data-dir="1" aria-label="Mover para direita">▶</button>
+    </div>
+  </section>
+  <footer>FEITO COM HUMOR, CÓDIGO E UM POUCO DE DESESPERO.</footer>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
